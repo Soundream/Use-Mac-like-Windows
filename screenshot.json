@@ -1,0 +1,30 @@
+{
+    "description": "Win+P => Cmd+Ctrl+Shift+4, Screenshot to clipboard",
+    "manipulators": [
+        {
+            "conditions": [
+                {
+                    "bundle_identifiers": [
+                        "^com\\.microsoft\\.rdc$",
+                        "^com\\.vmware\\.fusion$"
+                    ],
+                    "type": "frontmost_application_unless"
+                }
+            ],
+            "from": {
+                "key_code": "p",
+                "modifiers": {
+                    "mandatory": ["left_option"],
+                    "optional": ["any"]
+                }
+            },
+            "to": [
+                {
+                    "key_code": "4",
+                    "modifiers": ["left_command", "left_control", "left_shift"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}

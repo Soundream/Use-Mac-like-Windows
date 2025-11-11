@@ -1,0 +1,21 @@
+{
+    "description": "Win+L => Ctrl+Cmd+Q (Lock Screen)",
+    "manipulators": [
+        {
+            "from": {
+                "key_code": "l",
+                "modifiers": {
+                    "mandatory": ["left_option"],
+                    "optional": ["any"]
+                }
+            },
+            "to": [
+                {
+                    "key_code": "q",
+                    "modifiers": ["left_control", "left_command"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}
