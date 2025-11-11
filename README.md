@@ -41,8 +41,8 @@ Karabiner-Elements is a powerful keyboard customization tool that remaps keyboar
 ### Step 2: Complex Modifications
 
 1. Go to **Complex Modifications** tab
-2. Click **Add rule** → **Import more rules from the Internet** (or **Add your own rule**)
-3. Copy and paste the JSON content from the rule files in this repository
+2. Click **Add your own rule**
+3. Copy and paste the JSON content from the rule files in this repository one by one
 4. Enable the rules you want to use
 
 **Alternative**: You can also click **Add predefined rule** to download other rule sets from the community.
