@@ -85,6 +85,11 @@ This repository contains the following keyboard mapping rules:
 - Windows-style screenshot shortcut
 - Excludes VMware Fusion and Remote Desktop applications
 
+### 8. **Developer Tools** (`developer tools.json`)
+- Maps `F12` → `Cmd+Option+I` (Open Chrome DevTools)
+- Only active when Google Chrome is the frontmost application
+- Keeps the familiar Windows F12 workflow for debugging
+
 ## 🧠 Understanding the Logic
 
 Each rule follows this structure:
